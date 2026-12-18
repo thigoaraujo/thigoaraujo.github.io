@@ -300,3 +300,5 @@ img { display: block; max-width: 100%; }
   .ferramentas dt { font-size: 24px; }
   .rotulo-casos { margin-bottom: 20px !important; }
 }
+@media (min-width: 821px) { .alem ul { grid-template-columns: repeat(3, 1fr); gap: 36px 40px; } }
+@media (max-width: 820px) { .resolve { margin-top: 56px; } .alem b { font-size: 22px; } }
