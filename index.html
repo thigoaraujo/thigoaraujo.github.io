@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Londrina+Solid:wght@400;900&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261218d">
+<link rel="stylesheet" href="style.css?v=20261218e">
 </head>
 <body>
 
@@ -55,6 +55,12 @@
     <p>Comecei pela saúde coletiva, passei por banco e cheguei ao código pelo curso de Sistemas para Internet. O que levo de cada lugar é o mesmo método: entender a rotina de quem usa, desenhar a tela e construir o sistema inteiro. Funciona num posto de saúde, num banco, numa loja ou num app entre amigos.</p>
   </div>
   <figure class="foto foto-sobre"><img src="img/thiago-sobre-2.webp" width="365" height="588" alt="Thiago andando com um caderno aberto na mão"></figure>
+  <dl class="fatos">
+    <div><dt>Faço</dt><dd>Sistemas web, aplicativos, painéis e sites, do desenho à publicação</dd></div>
+    <div><dt>Já atuei em</dt><dd>Saúde pública, bancos e comércio</dd></div>
+    <div><dt>Formação</dt><dd>Tecnólogo em Sistemas para Internet e técnico em Vigilância em Saúde</dd></div>
+    <div><dt>Interesses</dt><dd>Governo digital, desenvolvimento web, dados e experiência de uso</dd></div>
+  </dl>
   <span class="numero">01</span>
   <svg class="ast a3"><use href="#ast"/></svg>
 </section>
@@ -73,14 +79,37 @@
     <p class="rotulo">O que eu faço</p>
     <ul>
       <li><b>UX/UI</b><span>fluxos e telas pensados com quem usa</span></li>
-      <li><b>Front</b><span>HTML, CSS e JavaScript</span></li>
-      <li><b>Back</b><span>Node.js, Express e APIs</span></li>
-      <li><b>Dados</b><span>PostgreSQL</span></li>
+      <li><b>Front</b><span>HTML, CSS, Tailwind e JavaScript</span></li>
+      <li><b>Back</b><span>Node.js, Express, APIs REST e Python</span></li>
+      <li><b>Dados</b><span>PostgreSQL, SQLite e Google Sheets</span></li>
       <li><b>Mobile</b><span>Android e iOS com Capacitor</span></li>
-      <li><b>Deploy</b><span>Linux, Nginx e homologação</span></li>
+      <li><b>Deploy</b><span>Linux, Nginx, Git e GitHub</span></li>
     </ul>
   </div>
 
+  <div class="ferramentas">
+    <p class="rotulo">Ferramentas do dia a dia</p>
+    <dl>
+      <div><dt>Código</dt><dd>JavaScript, HTML, CSS, Tailwind, Node.js, Express, Python</dd></div>
+      <div><dt>Dados</dt><dd>PostgreSQL, SQLite, Neon, Google Sheets, Apps Script</dd></div>
+      <div><dt>Celular</dt><dd>Capacitor, Android SDK, PWA</dd></div>
+      <div><dt>Servidor</dt><dd>Linux Ubuntu, Nginx, PM2, Render, GitHub Pages</dd></div>
+      <div><dt>Integrações</dt><dd>APIs REST, WhatsApp Cloud API, dados abertos</dd></div>
+      <div><dt>Rotina</dt><dd>Git, GitHub, Playwright para testes, Claude Code</dd></div>
+    </dl>
+  </div>
+
+  <div class="resolve">
+    <p class="rotulo">O que esses sistemas resolvem</p>
+    <ul>
+      <li><b>Regulação</b> Pedidos de consultas e exames, da solicitação ao agendamento.</li>
+      <li><b>Faturamento</b> Conferência e envio da produção que o município apresenta ao SUS.</li>
+      <li><b>Transporte</b> Viagens de pacientes que se tratam em outra cidade.</li>
+      <li><b>Painéis</b> Números do dia para quem atende e para quem decide.</li>
+    </ul>
+  </div>
+
+  <p class="rotulo rotulo-casos">O que muda para quem usa</p>
   <div class="casos">
     <article>
       <h3>Fácil de entender</h3>
@@ -117,35 +146,35 @@
         <img src="img/ilus-pipocou.svg" width="400" height="480" alt="Ilustração de um balde de pipoca">
         <img class="icone" src="img/icone-pipocou.png" width="96" height="96" alt="Ícone do Pipocou">
       </div>
-      <figcaption><em>pessoal · entretenimento</em><strong>Pipocou</strong>Diário de filmes e séries em forma de mural, com perfis e seguidores. Web, Android e iPhone. <a href="https://pipocou.onrender.com">pipocou.onrender.com</a> <button class="ver-telas" type="button" data-projeto="pipocou" data-qt="3" data-nome="Pipocou">Ver telas</button></figcaption>
+      <figcaption><em>pessoal · entretenimento</em><strong>Pipocou</strong>Diário de filmes e séries em forma de mural, com perfis e seguidores. Web, Android e iPhone. <a href="https://pipocou.onrender.com">pipocou.onrender.com</a> <small>Feito com Node.js, PostgreSQL e API de filmes TMDB</small> <button class="ver-telas" type="button" data-projeto="pipocou" data-qt="3" data-nome="Pipocou">Ver telas</button></figcaption>
     </figure>
     <figure class="tela t2">
       <div class="ilus">
         <img src="img/ilus-fechou.svg" width="400" height="480" alt="Ilustração de uma moeda com sinal de conferido">
         <img class="icone" src="img/icone-fechou.png" width="96" height="96" alt="Ícone do Fechou">
       </div>
-      <figcaption><em>pessoal · finanças</em><strong>Fechou</strong>Controle financeiro que funciona sem internet, com lembrete de vencimento, no Android e no iPhone. Nada sai do celular. <button class="ver-telas" type="button" data-projeto="fechou" data-qt="3" data-nome="Fechou">Ver telas</button></figcaption>
+      <figcaption><em>pessoal · finanças</em><strong>Fechou</strong>Controle financeiro que funciona sem internet, com lembrete de vencimento, no Android e no iPhone. Nada sai do celular. <small>Feito com JavaScript e Capacitor</small> <button class="ver-telas" type="button" data-projeto="fechou" data-qt="3" data-nome="Fechou">Ver telas</button></figcaption>
     </figure>
     <figure class="tela t3">
       <div class="ilus">
         <img src="img/ilus-tramita.svg" width="400" height="480" alt="Ilustração do Congresso Nacional">
         <img class="icone" src="img/icone-tramita.png" width="96" height="96" alt="Ícone do Tramita">
       </div>
-      <figcaption><em>pessoal · política</em><strong>Tramita</strong>Acompanha projetos de lei direto dos dados abertos do Senado e da Câmara, com aviso quando um projeto anda. <button class="ver-telas" type="button" data-projeto="tramita" data-qt="3" data-nome="Tramita">Ver telas</button></figcaption>
+      <figcaption><em>pessoal · política</em><strong>Tramita</strong>Acompanha projetos de lei direto dos dados abertos do Senado e da Câmara, com aviso quando um projeto anda. <small>Feito com Capacitor e APIs do Senado e da Câmara</small> <button class="ver-telas" type="button" data-projeto="tramita" data-qt="3" data-nome="Tramita">Ver telas</button></figcaption>
     </figure>
     <figure class="tela t4">
       <div class="ilus">
         <img src="img/ilus-rio.svg" width="400" height="480" alt="Ilustração do Pão de Açúcar com bondinho e calçadão">
         <img class="icone" src="img/icone-rio.png" width="96" height="96" alt="Ícone do Rio de Bolso">
       </div>
-      <figcaption><em>pessoal · viagem</em><strong>Rio de Bolso</strong>Para viajar com amigos e família: roteiro, mapa, gastos divididos e cofrinho de cada um, tudo numa planilha compartilhada. Abre no Android, no iPhone e no computador. <button class="ver-telas" type="button" data-projeto="rio" data-qt="3" data-nome="Rio de Bolso">Ver telas</button></figcaption>
+      <figcaption><em>pessoal · viagem</em><strong>Rio de Bolso</strong>Para viajar com amigos e família: roteiro, mapa, gastos divididos e cofrinho de cada um, tudo numa planilha compartilhada. Abre no Android, no iPhone e no computador. <small>Feito com JavaScript, Apps Script e Google Sheets</small> <button class="ver-telas" type="button" data-projeto="rio" data-qt="3" data-nome="Rio de Bolso">Ver telas</button></figcaption>
     </figure>
     <figure class="tela t5">
       <div class="ilus">
         <img src="img/ilus-noli.svg" width="400" height="480" alt="Ilustração de um vaso e uma xícara de cerâmica">
         <img class="icone" src="img/icone-noli.png" width="96" height="96" alt="Ícone do Nóli">
       </div>
-      <figcaption><em>cliente · comércio</em><strong>Nóli</strong>Vitrine on-line de um ateliê de cerâmica fria: catálogo das peças com pedido direto pelo Instagram. <a href="https://studiotavi.github.io/noli/">ver o site</a> <button class="ver-telas" type="button" data-projeto="noli" data-qt="2" data-nome="Nóli">Ver telas</button></figcaption>
+      <figcaption><em>cliente · comércio</em><strong>Nóli</strong>Vitrine on-line de um ateliê de cerâmica fria: catálogo das peças com pedido direto pelo Instagram. <a href="https://studiotavi.github.io/noli/">ver o site</a> <small>Feito com HTML, CSS e JavaScript</small> <button class="ver-telas" type="button" data-projeto="noli" data-qt="2" data-nome="Nóli">Ver telas</button></figcaption>
     </figure>
   </div>
 </section>
@@ -164,7 +193,7 @@
           <em>trabalho</em>
           <h3>Secretaria Municipal de Saúde</h3>
           <p class="sub">Águas Lindas de Goiás</p>
-          <p>Desenvolvimento dos sistemas de regulação, faturamento e transporte.</p>
+          <p>Desenho, desenvolvo e mantenho os sistemas de regulação, faturamento e transporte, da tela ao servidor.</p>
         </div>
       </li>
       <li>
@@ -174,7 +203,7 @@
           <em>trabalho</em>
           <h3>Caixa Econômica Federal</h3>
           <p class="sub">pela Digisystem</p>
-          <p>Suporte técnico N1 e automação com Runbook e Orchestrator.</p>
+          <p>Suporte técnico N1 aos usuários internos, acesso remoto para resolver incidentes e automação de processos com Runbook e Orchestrator.</p>
         </div>
       </li>
       <li>
@@ -184,7 +213,7 @@
           <em>estágio</em>
           <h3>Banco de Brasília</h3>
           <p class="sub">BRB</p>
-          <p>Trilhas e automação de atendimento, análise de dados.</p>
+          <p>Automação e trilhas de atendimento, suporte ao sistema de chamados, análise de dados e demandas do SAC.</p>
         </div>
       </li>
       <li>
@@ -194,7 +223,7 @@
           <em>formação</em>
           <h3>Instituto Federal de Brasília</h3>
           <p class="sub">Tecnólogo em Sistemas para Internet</p>
-          <p>Dois projetos de iniciação científica, um deles premiado.</p>
+          <p>Iniciação científica (2023 a 2024): monitoramento digital de projetos e programas das escolas de ensino médio do Plano Piloto.</p>
           <p class="premio">Prêmio Gov.Inova 2024</p>
         </div>
       </li>
@@ -205,11 +234,11 @@
           <em>formação</em>
           <h3>Instituto Federal de Goiás</h3>
           <p class="sub">Técnico em Vigilância em Saúde</p>
-          <p>Curso técnico com iniciação científica.</p>
+          <p>Iniciação científica (2020 a 2021): capacitação em primeiros socorros para servidores da educação.</p>
         </div>
       </li>
     </ol>
-    <p class="selos"><b>Certificações</b><span>ITIL 4 Foundation</span><span>LGPD</span></p>
+    <p class="selos"><b>Cursos</b><span>ITIL 4 Foundation</span><span>LGPD</span><span>Open Finance</span><span>Suporte técnico</span></p>
   </div>
   <svg class="ast a6"><use href="#ast"/></svg>
 </section>
@@ -254,7 +283,7 @@
 (function () {
   if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   document.documentElement.classList.add('anima');
-  var alvos = document.querySelectorAll('.bloco .cab, .bloco .foto, .siglas li, .casos article, .sus, .tela, .linha li, .selos, .contato h2, .contato p');
+  var alvos = document.querySelectorAll('.bloco .cab, .bloco .foto, .siglas li, .casos article, .fatos div, .resolve li, .ferramentas, .sus, .tela, .linha li, .selos, .contato h2, .contato p');
   var obs = new IntersectionObserver(function (itens) {
     itens.forEach(function (i) { if (i.isIntersecting) { i.target.classList.add('visivel'); obs.unobserve(i.target); } });
   }, { threshold: 0.15 });
