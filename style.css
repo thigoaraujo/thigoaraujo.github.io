@@ -232,3 +232,29 @@ img { display: block; max-width: 100%; }
   .tela em { font-size: 9px; padding: 1px 7px; letter-spacing: .05em; margin-bottom: 6px; }
   .ver-telas { font-size: 12px; padding: 6px 14px; margin-top: 10px; }
 }
+
+/* fotos novas: as sentadas encostam na borda esquerda, onde a foto original termina */
+:root { --lado: max(32px, calc((100vw - 1180px) / 2)); }
+.foto-capa { width: min(460px, 72vw); }
+.foto-sobre { width: min(370px, 66vw); }
+.foto-saude, .foto-traj { width: auto; margin-left: calc(-1 * var(--lado)); }
+.contato { position: relative; }
+.foto-contato img { display: block; width: 100%; height: auto; }
+@media (min-width: 821px) {
+  .contato { padding-left: calc(var(--lado) + 400px); min-height: 560px; display: flex; flex-direction: column; justify-content: center; }
+  .foto-contato { position: absolute; left: 0; bottom: 0; width: min(470px, 38vw); }
+}
+@media (max-width: 820px) {
+  .foto-sobre { width: min(290px, 74vw); }
+  .foto-saude, .foto-traj { width: min(340px, 88vw); max-width: none; margin-left: -24px; }
+  .foto-contato { width: min(330px, 84vw); margin: 40px 0 0 -24px; }
+  .contato { padding-bottom: 0; display: flex; flex-direction: column; align-items: flex-start; }
+  .contato .foto-contato { order: 9; }
+}
+.foto-sobre { z-index: 2; }
+.foto-saude img { display: block; }
+.foto-saude::after { content: ""; position: absolute; left: 0; bottom: -4px; width: 100vw; height: 4px; background: var(--rosa); }
+@media (max-width: 820px) {
+  .foto-saude { margin-bottom: 48px; }
+  .contato h2, .contato p { align-self: center; }
+}
