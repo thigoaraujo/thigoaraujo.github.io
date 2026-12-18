@@ -302,3 +302,7 @@ img { display: block; max-width: 100%; }
 }
 @media (min-width: 821px) { .alem ul { grid-template-columns: repeat(3, 1fr); gap: 36px 40px; } }
 @media (max-width: 820px) { .resolve { margin-top: 56px; } .alem b { font-size: 22px; } }
+@media (min-width: 821px) { .resolve:not(.alem) ul { grid-template-columns: repeat(5, 1fr); gap: 24px; } }
+@media (min-width: 821px) and (max-width: 1100px) { .resolve:not(.alem) ul { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 820px) { .resolve:not(.alem) li:last-child { grid-column: 1 / -1; } }
+.resolve li, .etapa p, .casos p, .fatos dd, .cab p { text-wrap: pretty; }
