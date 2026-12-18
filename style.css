@@ -154,7 +154,7 @@ img { display: block; max-width: 100%; }
   .rotulo { font-size: 26px; }
   .foto-saude { max-width: 280px; margin: 0 auto 32px; }
   .casos { grid-template-columns: 1fr; gap: 36px; }
-  .telas { grid-template-columns: 1fr; gap: 64px; max-width: 300px; margin-left: auto; margin-right: auto; }
+  .telas { grid-template-columns: 1fr 1fr; gap: 40px 16px; margin-top: 48px; }
   .t2 { transform: rotate(2deg); }
   .tela, .t4, .t5 { grid-column: auto; }
   .t5 { transform: rotate(-2deg); }
@@ -197,4 +197,16 @@ img { display: block; max-width: 100%; }
   .galeria-telas { justify-content: flex-start; padding: 0 24px 24px; }
   .galeria-telas img { height: auto; width: 78vw; }
   .galeria-topo h2 { font-size: 34px; }
+}
+
+@media (max-width: 820px) {
+  .telas .tela, .telas .t4 { grid-column: auto; }
+  .telas .t5 { grid-column: 1 / -1; justify-self: center; width: calc(50% - 8px); }
+  .t1 { transform: rotate(-2deg); } .t2 { transform: rotate(1.5deg); } .t3 { transform: rotate(-1deg); } .t4 { transform: rotate(1.5deg); } .t5 { transform: rotate(-1.5deg); }
+  .tela img { border-width: 5px; }
+  .tela .icone { width: 46px; height: 46px; right: -8px; bottom: -12px; border-width: 3px; border-radius: 13px; }
+  .tela figcaption { margin-top: 16px; font-size: 12.5px; line-height: 1.5; }
+  .tela strong { font-size: 27px; }
+  .tela em { font-size: 9px; padding: 1px 7px; letter-spacing: .05em; margin-bottom: 6px; }
+  .ver-telas { font-size: 12px; padding: 6px 14px; margin-top: 10px; }
 }
